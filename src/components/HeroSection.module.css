@@ -1,0 +1,57 @@
+.hero {
+  background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+}
+
+.link {
+  display: block;
+  padding: 2rem 2.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.categoryBadge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3em 0.8em;
+  border-radius: 20px;
+  background: #ebf4ff;
+  color: #2b6cb0;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #f7fafc;
+  margin: 0 0 1rem;
+}
+
+.summary {
+  font-size: 0.95rem;
+  color: #e2e8f0;
+  line-height: 1.8;
+  margin: 0 0 1.5rem;
+}
+
+.meta {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.8rem;
+  color: #a0aec0;
+}
+
+@media (max-width: 600px) {
+  .link {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.2rem;
+  }
+}
